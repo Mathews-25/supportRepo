@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Support Tickets</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="header-title">Support</h1>
+        <div class="header-actions">
+          <div class="search-container">
+            <svg
+              class="search-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="6" cy="6" r="5"></circle>
+              <path d="m11 11 4 4"></path>
+            </svg>
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search tickets..."
+            />
+          </div>
+          <button class="btn btn-primary">+ New Ticket</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+      <!-- Ticket List Section -->
+      <div>
+        <!-- Filters -->
+        <div class="filters">
+          <span class="filter-label">Status:</span>
+          <div class="filter-group">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="open">Open</button>
+            <button class="filter-btn" data-filter="in-progress">
+              In Progress
+            </button>
+            <button class="filter-btn" data-filter="resolved">Resolved</button>
+          </div>
+        </div>
+
+        <!-- Ticket List -->
+        <div class="ticket-list">
+          <!-- Ticket 1 -->
+          <div class="ticket-card active" data-ticket="1">
+            <div class="ticket-header">
+              <div>
+                <div class="ticket-id">#TKT-2024-001</div>
+                <div class="ticket-subject">
+                  Login page not loading on mobile devices
+                </div>
+              </div>
+              <div class="ticket-badges">
+                <span class="badge badge-priority-urgent">Urgent</span>
+                <span class="badge badge-status-open">Open</span>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div class="ticket-customer">
+                <div class="avatar">BE</div>
+                <span>Baptiste</span>
+              </div>
+              <div class="ticket-time">2 hours ago</div>
+            </div>
+          </div>
+
+          <!-- Ticket 2 -->
+          <div class="ticket-card" data-ticket="2">
+            <div class="ticket-header">
+              <div>
+                <div class="ticket-id">#TKT-2024-002</div>
+                <div class="ticket-subject">
+                  Payment processing error - transaction declined
+                </div>
+              </div>
+              <div class="ticket-badges">
+                <span class="badge badge-priority-high">High</span>
+                <span class="badge badge-status-in-progress">In Progress</span>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div class="ticket-customer">
+                <div class="avatar">SM</div>
+                <span>Sarah Miller</span>
+              </div>
+              <div class="ticket-time">4 hours ago</div>
+            </div>
+          </div>
+
+          <!-- Ticket 3 -->
+          <div class="ticket-card" data-ticket="3">
+            <div class="ticket-header">
+              <div>
+                <div class="ticket-id">#TKT-2024-003</div>
+                <div class="ticket-subject">
+                  Feature request: Dark mode support
+                </div>
+              </div>
+              <div class="ticket-badges">
+                <span class="badge badge-priority-medium">Medium</span>
+                <span class="badge badge-status-open">Open</span>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div class="ticket-customer">
+                <div class="avatar">MC</div>
+                <span>Michael Chen</span>
+              </div>
+              <div class="ticket-time">1 day ago</div>
+            </div>
+          </div>
+
+          <!-- Ticket 4 -->
+          <div class="ticket-card" data-ticket="4">
+            <div class="ticket-header">
+              <div>
+                <div class="ticket-id">#TKT-2024-004</div>
+                <div class="ticket-subject">
+                  Account verification email not received
+                </div>
+              </div>
+              <div class="ticket-badges">
+                <span class="badge badge-priority-medium">Medium</span>
+                <span class="badge badge-status-resolved">Resolved</span>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div class="ticket-customer">
+                <div class="avatar">EJ</div>
+                <span>Emma Johnson</span>
+              </div>
+              <div class="ticket-time">2 days ago</div>
+            </div>
+          </div>
+
+          <!-- Ticket 5 -->
+          <div class="ticket-card" data-ticket="5">
+            <div class="ticket-header">
+              <div>
+                <div class="ticket-id">#TKT-2024-005</div>
+                <div class="ticket-subject">
+                  API documentation update needed
+                </div>
+              </div>
+              <div class="ticket-badges">
+                <span class="badge badge-priority-low">Low</span>
+                <span class="badge badge-status-open">Open</span>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div class="ticket-customer">
+                <div class="avatar">RP</div>
+                <span>Robert Park</span>
+              </div>
+              <div class="ticket-time">3 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preview Panel -->
+      <div class="preview-panel">
+        <div class="preview-header">
+          <div class="preview-title">#TKT-2024-001</div>
+          <div class="preview-meta">
+            <span>Baptiste</span>
+            <span>•</span>
+            <span>2 hours ago</span>
+          </div>
+        </div>
+
+        <div class="preview-content">
+          <!-- Message 1 -->
+          <div class="message customer">
+            <div class="message-avatar">BE</div>
+            <div class="message-body">
+              <div class="message-sender">Baptiste</div>
+              <div class="message-time">2 hours ago</div>
+              <div class="message-text">
+                Hi, I'm experiencing an issue with the login page on my mobile
+                device. The page doesn't load properly and I keep getting a
+                blank screen.
+              </div>
+            </div>
+          </div>
+
+          <!-- Message 2 -->
+          <div class="message">
+            <div class="message-avatar">AS</div>
+            <div class="message-body">
+              <div class="message-sender">Agent Support</div>
+              <div class="message-time">1 hour ago</div>
+              <div class="message-text">
+                Thank you for reporting this issue. I'm sorry to hear you're
+                experiencing problems with the login page on mobile. Can you
+                please provide me with the following information:
+              </div>
+            </div>
+          </div>
+
+          <!-- Message 3 -->
+          <div class="message">
+            <div class="message-avatar">AS</div>
+            <div class="message-body">
+              <div class="message-sender">Agent Support</div>
+              <div class="message-time">1 hour ago</div>
+              <div class="message-text">
+                1. What device and browser are you using? 2. Have you tried
+                clearing your browser cache? 3. Are you able to access the page
+                on desktop?
+              </div>
+            </div>
+          </div>
+
+          <!-- Message 4 -->
+          <div class="message customer">
+            <div class="message-avatar">BE</div>
+            <div class="message-body">
+              <div class="message-sender">Baptiste</div>
+              <div class="message-time">30 minutes ago</div>
+              <div class="message-text">
+                I'm using iPhone 14 with Safari. I tried clearing the cache but
+                it didn't help. The page works fine on my desktop though.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-footer">
+          <textarea
+            class="reply-input"
+            placeholder="Type your reply..."
+          ></textarea>
+          <div class="reply-actions">
+            <button class="btn btn-secondary">Cancel</button>
+            <button class="btn btn-primary">Send Reply</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
